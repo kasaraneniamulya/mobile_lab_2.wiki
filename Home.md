@@ -17,3 +17,4 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/
                                           FACE DETECT
 Step1:
 Created three buttons for choosing the image 
+https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/FaceDetect/FaceDetectCamera-master/app/src/main/res/layout/activity_main.xml
