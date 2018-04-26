@@ -18,3 +18,10 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/
 Step1:
 Created three buttons for choosing the image 
 https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/FaceDetect/FaceDetectCamera-master/app/src/main/res/layout/activity_main.xml
+![](https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-211417.png)
+
+Step2:
+Wrote some code to detect face from live in face detect activity.java and to detect face from the gallery image in photo detect activity.java
+
+Step3:
+Wrote some logic to display detected frames per second, smile probability and eye distance
