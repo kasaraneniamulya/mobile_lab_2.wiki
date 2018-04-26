@@ -27,3 +27,4 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/FaceDetect/F
 
 Step3:
 Wrote some logic to display detected frames per second, smile probability and eye distance
+https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-211520.png
