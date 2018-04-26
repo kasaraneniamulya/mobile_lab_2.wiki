@@ -8,4 +8,3 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/
 
 Step2:
 Wrote some code for counting the steps in main activity.java following the TODO instructions
-
