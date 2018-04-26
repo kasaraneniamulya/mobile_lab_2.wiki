@@ -9,3 +9,4 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/
 Step2:
 Wrote some code for counting the steps in main activity.java following the TODO instructions
 https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/app/src/main/java/com/example/android/karthik/stepcounter/MainActivity.java
+![](https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-212007.png)
