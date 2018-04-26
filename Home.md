@@ -12,3 +12,8 @@ https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/source/StepCounter/
 ![](https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-212007.png)
 ![](https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-212029.png)
 ![](https://github.com/kasaraneniamulya/mobile_lab_2/blob/master/documentation/Screenshot_20180425-212043.png)
+
+                                           TASK-2
+                                          FACE DETECT
+Step1:
+Created three buttons for choosing the image 
